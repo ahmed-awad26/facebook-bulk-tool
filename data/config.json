@@ -1,0 +1,10 @@
+{
+  "download_dir": "/mnt/data/facebook_bulk_termux_tool/downloads",
+  "cookies_file": "",
+  "default_format": "bv*+ba/b",
+  "write_thumbnail": true,
+  "write_info_json": true,
+  "merge_output_format": "mp4",
+  "restrict_filenames": false,
+  "facebook_only": true
+}
